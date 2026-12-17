@@ -66,7 +66,7 @@ python3 code/09_release.py      # blog post, Zenodo files
 
 - Ino Tadataka and team, Dai Nihon Enkai Yochi Zenzu, large-scale sheets 1 to 40, manuscript copy, Library of Congress Geography and Map Division, item 2001620020 (https://www.loc.gov/item/2001620020/). Public domain; photographs via Wikimedia Commons ("Dai Nihon enkai yochi zenzu LOC 2001620020-N.jpg").
 - Dai Nihon Zenzu, Army General Staff Bureau, 1878, Wikimedia Commons, public domain.
-- Replica photograph: Wikimedia Commons, "Inoh taizu 01.jpg" (https://commons.wikimedia.org/wiki/File:Inoh_taizu_01.jpg).
+- Replica photograph by [Hatukanezumi](https://commons.wikimedia.org/wiki/File:Inoh_taizu_01.jpg), 2010. The web JPEG was re-encoded and is shared under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 - Natural Earth 1:10m and 1:50m countries (public domain). Optional relief tiles on the page: Esri.
 
 ## Citation

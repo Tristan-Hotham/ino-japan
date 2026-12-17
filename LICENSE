@@ -23,7 +23,8 @@ SOFTWARE.
 
 This licence covers the code in code/, reddit/collage.py and the page scripts.
 The text of the page, paper and blog post, the figures and the derived data
-files in data/ are released under CC BY 4.0. The map images in img/ (the
-Library of Congress copy of Ino Tadataka's Dai Nihon Enkai Yochi Zenzu, the
-1878 Army General Staff map, and the replica photograph, all from Wikimedia
-Commons) are in the public domain. Natural Earth data are public domain.
+files in data/ are released under CC BY 4.0. The Library of Congress map sheets, the 1878 Army General Staff map and Natural Earth data are public domain.
+
+Separate terms for img/replica.jpg
+Hatukanezumi, “Inoh taizu 01.jpg” (2010), Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Inoh_taizu_01.jpg
+The photograph was re-encoded as a JPEG for the web. The photograph and this copy are licensed under CC BY-SA 3.0 Unported. https://creativecommons.org/licenses/by-sa/3.0/

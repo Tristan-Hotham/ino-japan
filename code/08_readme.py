@@ -71,7 +71,7 @@ python3 code/09_release.py      # blog post, Zenodo files
 
 - Ino Tadataka and team, Dai Nihon Enkai Yochi Zenzu, large-scale sheets 1 to {s['last_sheet']}, manuscript copy, Library of Congress Geography and Map Division, item 2001620020 ({LOC_URL}). Public domain; photographs via Wikimedia Commons ("Dai Nihon enkai yochi zenzu LOC 2001620020-N.jpg").
 - Dai Nihon Zenzu, Army General Staff Bureau, 1878, Wikimedia Commons, public domain.
-- Replica photograph: Wikimedia Commons, "Inoh taizu 01.jpg" ({COMMONS_REPLICA}).
+- Replica photograph by [Hatukanezumi](https://commons.wikimedia.org/wiki/File:Inoh_taizu_01.jpg), 2010. The web JPEG was re-encoded and is shared under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 - Natural Earth 1:10m and 1:50m countries (public domain). Optional relief tiles on the page: Esri.
 
 ## Citation
@@ -90,10 +90,11 @@ lic += """
 
 This licence covers the code in code/, reddit/collage.py and the page scripts.
 The text of the page, paper and blog post, the figures and the derived data
-files in data/ are released under CC BY 4.0. The map images in img/ (the
-Library of Congress copy of Ino Tadataka's Dai Nihon Enkai Yochi Zenzu, the
-1878 Army General Staff map, and the replica photograph, all from Wikimedia
-Commons) are in the public domain. Natural Earth data are public domain.
+files in data/ are released under CC BY 4.0. The Library of Congress map sheets, the 1878 Army General Staff map and Natural Earth data are public domain.
+
+Separate terms for img/replica.jpg
+Hatukanezumi, “Inoh taizu 01.jpg” (2010), Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Inoh_taizu_01.jpg
+The photograph was re-encoded as a JPEG for the web. The photograph and this copy are licensed under CC BY-SA 3.0 Unported. https://creativecommons.org/licenses/by-sa/3.0/
 """
 open(os.path.join(ROOT, "LICENSE"), "w", encoding="utf-8").write(lic)
 
