@@ -76,3 +76,5 @@ Hotham, T. (2026) Ino's Japan: how close did the survey map of 1821 get? Zenodo.
 Dr Tristan Hotham, Independent researcher. ORCID 0000-0003-4931-9349.
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
+
+[File-specific terms and current download](REUSE.md)
